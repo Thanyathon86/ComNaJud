@@ -44,10 +44,6 @@ const SidebarLeft: React.FC<SidebarProps> = ({ active, onSelect }) => {
           </li>
         ))}
       </ul>
-
-      <button className="mt-4 w-full bg-orange-400 text-white p-3 rounded-lg font-bold hover:bg-orange-500">
-        สร้างชุดสเปค
-      </button>
     </aside>
   );
 };
